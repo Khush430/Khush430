@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+🔭 I’m currently working as a Data Analyst<br>👯 I’m looking to collaborate on data analyst projects<br>🤝 I’m looking for help with EDA process<br>🌱 I’m currently learning AI/ML<br>💬 Ask me about<br>⚡ Fun fact
 
 
 ## 🌐 Socials:
