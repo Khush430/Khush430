@@ -61,12 +61,12 @@ Right now I'm finishing my BSc in Data Science and Artificial Intelligence at th
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Khush430&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khush430&theme=github_dark&hide_border=true&layout=compact&count_private=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Khush430&theme=github_dark&hide_border=true&show_icons=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khush430&theme=github_dark&hide_border=true&layout=compact" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Khush430&theme=github-dark-blue&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Khush430&theme=github-dark-blue&hide_border=true" />
 </p>
 
 ---
